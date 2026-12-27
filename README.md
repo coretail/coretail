@@ -10,13 +10,20 @@ Cosmetics teams can organize product information and generate the four sections 
 
 [Open the DIP demo](https://dip-automation-system.onrender.com/)
 
-### [BantuUsaha.dev](https://bantuusaha.dev/)
+### [BantuUsaha.dev](https://bantuusaha.dev/) · Private repository
 
-Custom websites and web apps for Indonesian small businesses. [Explore services](https://bantuusaha.dev/)
+A bilingual site where Indonesian small businesses can compare website and automation packages and try a [café demo](https://bantuusaha.dev/demo/kedai-senja/index.html).
 
-### KasFlow
+- **Customer experience** — Browse a catalog and start an order through WhatsApp.
+- **Business operations** — Record an order once, track its progress and prepare sales reports.
 
-Private project. [Contact me on LinkedIn](https://www.linkedin.com/in/abdullah-dzaki/) for an overview.
+### KasFlow · Private repository
+
+A personal finance app that stores records on the user's device. Its dashboard shows how much money would be left after upcoming bills.
+
+- **Cash flow** — Track income, expenses and transfers, then compare spending by category and period.
+- **Bills and investments** — Manage PayLater installments, record partial payments and follow the estimated value of gold holdings.
+- **Privacy and backups** — Hide amounts on screen and export or restore a JSON backup.
 
 ## Get in touch
 
