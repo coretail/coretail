@@ -8,8 +8,6 @@ I build custom web apps and automate everyday workflows for small businesses in 
 
 Cosmetics teams can organize product information and generate the four sections of a Dokumen Informasi Produk (DIP) in one web app.
 
-[Open the DIP demo](https://dip-automation-system.onrender.com/)
-
 ### [BantuUsaha.dev](https://bantuusaha.dev/) · Private repository
 
 A bilingual site where Indonesian small businesses can compare website and automation packages and try a [café demo](https://bantuusaha.dev/demo/kedai-senja/index.html).
